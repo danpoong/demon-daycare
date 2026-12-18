@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Demon Daycare | A co-op daycare sim by Oroom Studio</title>
-  <meta name="description" content="Raise baby Demon Kings, fight Guardians and run a daycare with up to three friends. An indie co-op management game for PC by Oroom Studio.">
+  <meta name="description" content="Run a secret daycare for children who could become Demon Kings. Fight Guardians, protect their eggs and raise the children inside. Play solo or in online co-op.">
   <meta name="theme-color" content="#151423">
   <link rel="canonical" href="https://danpoong.net/demon-daycare/">
   <link rel="icon" type="image/png" href="./assets/ui/storybook.png">
@@ -18,7 +18,7 @@
   <meta property="og:image:height" content="941">
   <meta property="og:image:alt" content="An adventurer reads to two children by lantern light.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=children">
   <script src="./site.js" defer></script>
 </head>
 <body>
@@ -43,6 +43,7 @@
       </button>
       <nav aria-label="Main navigation" id="menu">
         <a href="#gameplay">Gameplay</a>
+        <a href="#children">Meet the children</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#press">Press kit</a>
         <a class="mail" href="mailto:yjjh0514@gmail.com"><svg class="i"><use href="#mail"/></svg>Contact</a>
@@ -52,6 +53,7 @@
       <div class="intro">
         <h1 class="wordmark"><img src="./assets/demon-daycare-logo.png" width="1400" height="680" alt="Demon Daycare" fetchpriority="high"></h1>
         <p class="hook">What if you could save the world<br><em>by raising its next Demon King?</em></p>
+        <p class="premise">Run a secret daycare for children who could grow up to become Demon Kings. Guide them from their first steps to graduation.</p>
         <div class="actions">
           <a href="#gameplay" class="button filled" id="watch"><svg class="i"><use href="#book"/></svg><span>Explore gameplay</span></a>
           <a href="./press/demon-daycare-press-kit.zip" download class="button secondary"><svg class="i"><use href="#download"/></svg>Download press kit</a>
@@ -65,7 +67,8 @@
     <section id="gameplay" class="gameplay section">
       <div class="wrap">
         <div class="eyebrow">Gameplay</div>
-        <h2>Your orders were to contain them.<br><em>You opened a daycare.</em></h2>
+        <h2>Raise them well. <em>Change their fate.</em></h2>
+        <p class="story">You were told to lock the children away. You opened a daycare instead. Neglect a child for too long and you might have to fight the very same child you tucked into bed last night.</p>
         <div class="features">
           <div class="feature-image">
             <img src="./assets/screenshots/daycare.jpg" id="chapter-image" width="1920" height="1140" loading="lazy" alt="A caregiver in armor holds a baby while three toddlers play in the yard.">
@@ -78,7 +81,7 @@
             </details>
             <details name="chapter" data-frame="transformation">
               <summary><img src="./assets/ui/c4.png" width="40" height="40" alt="">When the horns appear</summary>
-              <p>Neglect a child for too long and their old powers can return. You may find yourself fighting the same little Demon King you tucked in last night.</p>
+              <p>A neglected child can turn into a Demon King right in the nursery. If you defeat them, they come back as a baby and you get another chance.</p>
             </details>
             <details name="chapter" data-frame="skills">
               <summary><img src="./assets/ui/h1a.png" width="40" height="40" alt="">Run the daycare</summary>
@@ -86,7 +89,7 @@
             </details>
             <details name="chapter" data-frame="guardian">
               <summary><img src="./assets/ui/e3.png" width="40" height="40" alt="">Venture beyond the nursery</summary>
-              <p>Explore five regions with a sword, spear or bow. Bring home a Guardian’s egg and defend it until a new baby hatches.</p>
+              <p>Explore five regions with a sword, spear or bow. Take on the Guardians to bring home the eggs they protect. <a href="#children">Meet the children inside</a></p>
             </details>
             <details name="chapter" data-frame="cuddle">
               <summary><img src="./assets/ui/c9.png" width="40" height="40" alt="">Shape their future</summary>
@@ -98,6 +101,48 @@
             </details>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="children section" id="children" aria-labelledby="children-title">
+      <div class="wrap">
+        <div class="eyebrow">Meet the children</div>
+        <h2 id="children-title">Every boss battle begins<br><em>a new childhood.</em></h2>
+        <p class="story">Defeat a regional Guardian and bring home the egg it protected. Defend it against waves of monsters until it hatches. The baby inside once terrorized the entire region.</p>
+        <ul class="portraits">
+          <li>
+            <div class="cameo">
+              <img src="./assets/children/moa.jpg" width="648" height="648" loading="lazy" alt="Moa smiling with both arms outstretched.">
+              <img class="egg" src="./assets/children/meadow-egg.png" width="128" height="128" loading="lazy" alt="Meadow Egg">
+            </div>
+            <h3>Moa</h3>
+            <p>Egg guarded by the<br>Meadow Guardian</p>
+          </li>
+          <li>
+            <div class="cameo">
+              <img src="./assets/children/nadi.jpg" width="648" height="648" loading="lazy" alt="Nadi with dark curls and a curious expression.">
+              <img class="egg" src="./assets/children/wasteland-egg.png" width="128" height="128" loading="lazy" alt="Wildlands Egg">
+            </div>
+            <h3>Nadi</h3>
+            <p>Egg guarded by the<br>Wasteland Guardian</p>
+          </li>
+          <li>
+            <div class="cameo">
+              <img src="./assets/children/sol.jpg" width="648" height="648" loading="lazy" alt="Sol beaming in a red shirt.">
+              <img class="egg" src="./assets/children/ember-egg.png" width="128" height="128" loading="lazy" alt="Flame Egg">
+            </div>
+            <h3>Sol</h3>
+            <p>Egg guarded by the<br>Flame Guardian</p>
+          </li>
+          <li>
+            <div class="cameo">
+              <img src="./assets/children/niv.jpg" width="648" height="648" loading="lazy" alt="Niv sitting quietly with eyes closed.">
+              <img class="egg" src="./assets/children/frost-egg.png" width="128" height="128" loading="lazy" alt="Snowpeak Egg">
+            </div>
+            <h3>Niv</h3>
+            <p>Egg guarded by the<br>Snowpeak Guardian</p>
+          </li>
+        </ul>
+        <p class="story">As the eggs hatch, new regions open up to explore. Back at the daycare, each of these four children has two talents for you to nurture.</p>
       </div>
     </section>
     <section class="gallery section" id="screenshots">
@@ -158,7 +203,7 @@
         <div>
           <div class="eyebrow">Press kit</div>
           <h2>Demon Daycare</h2>
-          <p>A co-op management sim about raising the very children you were sent to contain. Run a daycare, lead expeditions and defend your home from monsters.</p>
+          <p>A co-op management sim for one to four players. Run a secret daycare for children who could become Demon Kings. Battle Guardians, defend their eggs and help each child grow up to choose their own path.</p>
           <a href="./press/demon-daycare-press-kit.zip" download class="button filled"><svg class="i"><use href="#download"/></svg>Download press kit</a>
           <p class="included">Logo, key art, 10 screenshots and an English fact sheet</p>
           <a class="text-link trailer-link" href="./assets/demon-daycare-trailer.mp4?v=coop" download hidden><svg class="i"><use href="#download"/></svg>Download gameplay trailer</a>

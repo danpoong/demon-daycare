@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demon Daycare | A co-op daycare sim by Oroom Studio</title>
+  <meta name="description" content="Raise baby Demon Kings, fight Guardians and run a daycare with up to three friends. An indie co-op management game for PC by Oroom Studio.">
+  <meta name="theme-color" content="#151423">
+  <link rel="canonical" href="https://danpoong.github.io/demon-daycare/">
+  <link rel="icon" type="image/png" href="./assets/ui/storybook.png">
+  <link rel="preload" as="image" href="./assets/demon-daycare-key-art.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Demon Daycare">
+  <meta property="og:description" content="What if you could save the world by raising its next Demon King? Play solo or with up to three friends.">
+  <meta property="og:url" content="https://danpoong.github.io/demon-daycare/">
+  <meta property="og:image" content="https://danpoong.github.io/demon-daycare/assets/demon-daycare-key-art.png">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="An adventurer reads to two children by lantern light.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8v16.4L20 12z" fill="currentColor" stroke-linejoin="round" stroke-width="2"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+    <symbol id="hamburger" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+  </svg>
+  <a class="skip" href="#gameplay">Skip to gameplay</a>
+  <header class="hero" id="home">
+    <div class="scene" aria-hidden="true"></div>
+    <div class="embers" aria-hidden="true"></div>
+    <div class="mast wrap">
+      <a class="studio" href="#home"><img src="./assets/ui/root.png" alt="" width="46" height="46"><span>Oroom Studio</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <svg class="i"><use href="#hamburger"/></svg>
+      </button>
+      <nav aria-label="Main navigation" id="menu">
+        <a href="#gameplay">Gameplay</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#press">Press kit</a>
+        <a class="mail" href="mailto:yjjh0514@gmail.com"><svg class="i"><use href="#mail"/></svg>Contact</a>
+      </nav>
+    </div>
+    <div class="hero-body wrap">
+      <div class="intro">
+        <h1 class="wordmark"><img src="./assets/demon-daycare-logo.png" width="1400" height="680" alt="Demon Daycare" fetchpriority="high"></h1>
+        <p class="hook">What if you could save the world<br><em>by raising its next Demon King?</em></p>
+        <div class="actions">
+          <a href="#gameplay" class="button filled" id="watch"><svg class="i"><use href="#book"/></svg><span>Explore gameplay</span></a>
+          <a href="./press/demon-daycare-press-kit.zip" download class="button secondary"><svg class="i"><use href="#download"/></svg>Download press kit</a>
+        </div>
+        <p class="hero-facts"><span>PC on Steam</span><span>1–4 players</span><span>Online co-op</span></p>
+      </div>
+    </div>
+    <a class="down" href="#gameplay" aria-label="Discover the game"><svg class="i"><use href="#right"/></svg></a>
+  </header>
+  <main>
+    <section id="gameplay" class="gameplay section">
+      <div class="wrap">
+        <div class="eyebrow">Gameplay</div>
+        <h2>Your orders were to contain them.<br><em>You opened a daycare.</em></h2>
+        <div class="features">
+          <div class="feature-image">
+            <img src="./assets/screenshots/daycare.jpg" id="chapter-image" width="1920" height="1140" loading="lazy" alt="A caregiver in armor holds a baby while three toddlers play in the yard.">
+            <a class="image-link" href="./assets/screenshots/daycare.jpg" aria-label="View full screenshot" data-pic="daycare"><svg class="i"><use href="#expand"/></svg></a>
+          </div>
+          <div class="chapters">
+            <details name="chapter" data-frame="daycare" open>
+              <summary><img src="./assets/ui/c11.png" width="40" height="40" alt="">Raise little Demon Kings</summary>
+              <p>Defeated Demon Kings come back as babies. Give each one a name, hold them through a nightmare and listen for their first word.</p>
+            </details>
+            <details name="chapter" data-frame="transformation">
+              <summary><img src="./assets/ui/c4.png" width="40" height="40" alt="">When the horns appear</summary>
+              <p>Neglect a child for too long and their old powers can return. You may find yourself fighting the same little Demon King you tucked in last night.</p>
+            </details>
+            <details name="chapter" data-frame="skills">
+              <summary><img src="./assets/ui/h1a.png" width="40" height="40" alt="">Run the daycare</summary>
+              <p>Grow food, cook favorite meals and build new beds. Learn skills that help you reach a crying child a little faster.</p>
+            </details>
+            <details name="chapter" data-frame="guardian">
+              <summary><img src="./assets/ui/e3.png" width="40" height="40" alt="">Venture beyond the nursery</summary>
+              <p>Explore five regions with a sword, spear or bow. Bring home a Guardian’s egg and defend it until a new baby hatches.</p>
+            </details>
+            <details name="chapter" data-frame="cuddle">
+              <summary><img src="./assets/ui/c9.png" width="40" height="40" alt="">Shape their future</summary>
+              <p>Teach teenagers new skills and hire graduates as staff. A child who forms a strong bond can write a letter to their closest caregiver.</p>
+            </details>
+            <details name="chapter" data-frame="defense">
+              <summary><img src="./assets/ui/h2a.png" width="40" height="40" alt="">Share the shift</summary>
+              <p>Play solo or team up with three friends online. Take turns cooking, keeping watch and reading bedtime stories. When monsters arrive, defend the yard together.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="gallery section" id="screenshots">
+      <div class="wrap">
+        <div class="gallery-title">
+          <div>
+            <div class="eyebrow">In development</div>
+            <h2>Screenshots</h2>
+          </div>
+          <a href="./press/demon-daycare-press-kit.zip" download class="text-link"><svg class="i"><use href="#download"/></svg>Download the press kit</a>
+        </div>
+        <div class="photos">
+          <a href="./assets/screenshots/meadows.jpg" data-pic="meadows" data-caption="The meadows" aria-label="Expand screenshot, The meadows">
+            <img src="./assets/screenshots/meadows.jpg" width="2112" height="1168" loading="lazy" alt="A knight follows a path beneath flowering trees.">
+            <span>The meadows<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/guardian.jpg" data-pic="guardian" data-caption="The Flame Guardian" aria-label="Expand screenshot, The Flame Guardian">
+            <img src="./assets/screenshots/guardian.jpg" width="2032" height="1143" loading="lazy" alt="A Guardian unleashes an eruption beneath an armored adventurer.">
+            <span>The Flame Guardian<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/orders.jpg" data-pic="orders" data-caption="The transfer order" aria-label="Expand screenshot, The transfer order">
+            <img src="./assets/screenshots/orders.jpg" width="1920" height="1080" loading="lazy" alt="A baby stands next to a transfer order marked Dangerous Entity.">
+            <span>The transfer order<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/cuddle.jpg" data-pic="cuddle" data-caption="A moment of comfort" aria-label="Expand screenshot, A moment of comfort">
+            <img src="./assets/screenshots/cuddle.jpg" width="1530" height="1370" loading="lazy" alt="A caregiver holds a baby close.">
+            <span>A moment of comfort<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/first-steps.jpg" data-pic="first-steps" data-caption="First steps" aria-label="Expand screenshot, First steps">
+            <img src="./assets/screenshots/first-steps.jpg" width="1440" height="1310" loading="lazy" alt="A toddler takes an unsteady step outside the daycare.">
+            <span>First steps<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/transformation.jpg" data-pic="transformation" data-caption="A Demon King awakens" aria-label="Expand screenshot, A Demon King awakens">
+            <img src="./assets/screenshots/transformation.jpg" width="1920" height="1080" loading="lazy" alt="The child sprouts horns and glowing violet eyes as magic gathers in one hand.">
+            <span>A Demon King awakens<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/daycare.jpg" data-pic="daycare" data-caption="The daycare yard" aria-label="Expand screenshot, The daycare yard">
+            <img src="./assets/screenshots/daycare.jpg" width="1920" height="1140" loading="lazy" alt="A caregiver in armor holds a baby while three toddlers play in the yard.">
+            <span>The daycare yard<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/naptime.jpg" data-pic="naptime" data-caption="Naptime" aria-label="Expand screenshot, Naptime">
+            <img src="./assets/screenshots/naptime.jpg" width="1500" height="1300" loading="lazy" alt="A baby sleeps in a wooden crib.">
+            <span>Naptime<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/skills.jpg" data-pic="skills" data-caption="Care skills" aria-label="Expand screenshot, Care skills">
+            <img src="./assets/screenshots/skills.jpg" width="1920" height="1080" loading="lazy" alt="The Care skill tree, with Quick Caregiver selected.">
+            <span>Care skills<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+          <a href="./assets/screenshots/defense.jpg" data-pic="defense" data-caption="Hatchery defense" aria-label="Expand screenshot, Hatchery defense">
+            <img src="./assets/screenshots/defense.jpg" width="1920" height="1080" loading="lazy" alt="An adventurer and two turrets defend the hatchery against monsters.">
+            <span>Hatchery defense<svg class="i"><use href="#expand"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="press" class="press section">
+      <div class="wrap facts">
+        <div>
+          <div class="eyebrow">Press kit</div>
+          <h2>Demon Daycare</h2>
+          <p>A co-op management sim about raising the very children you were sent to contain. Run a daycare, lead expeditions and defend your home from monsters.</p>
+          <a href="./press/demon-daycare-press-kit.zip" download class="button filled"><svg class="i"><use href="#download"/></svg>Download press kit</a>
+          <p class="included">Logo, key art, 10 screenshots and an English fact sheet</p>
+          <a class="text-link trailer-link" href="./assets/demon-daycare-trailer.mp4" download hidden><svg class="i"><use href="#download"/></svg>Download gameplay trailer</a>
+        </div>
+        <dl>
+          <div><dt>Developer</dt><dd>Oroom Studio</dd></div>
+          <div><dt>Platform</dt><dd>PC on Steam</dd></div>
+          <div><dt>Players</dt><dd>Solo or online co-op for 2–4</dd></div>
+          <div><dt>Languages</dt><dd>English and Korean</dd></div>
+          <div><dt>Status</dt><dd>In development</dd></div>
+          <div><dt>Early Access target</dt><dd>September 2027</dd></div>
+          <div><dt>Full release target</dt><dd>January 29, 2028</dd></div>
+          <div><dt>Engine</dt><dd>Made with Unity 6</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="about" id="studio">
+      <div class="wrap">
+        <div class="eyebrow">Oroom Studio</div>
+        <h2>Meet the team</h2>
+        <p>We’re a two-person indie studio in Seoul, South Korea. Demon Daycare is our game about the little moments between big adventures.</p>
+        <a class="text-link" href="mailto:yjjh0514@gmail.com"><svg class="i"><use href="#mail"/></svg>yjjh0514@gmail.com</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="studio" href="#home"><img src="./assets/ui/root.png" width="42" height="42" alt=""><span>Oroom Studio</span></a>
+      <small>© Oroom Studio</small>
+      <a class="to-top" href="#home">Back to top <svg class="i"><use href="#right"/></svg></a>
+    </div>
+  </footer>
+  <dialog class="media" id="lightbox" aria-label="Screenshot viewer">
+    <div class="viewer">
+      <button class="dismiss" type="button" aria-label="Close image" autofocus><svg class="i"><use href="#close"/></svg></button>
+      <img alt="" class="full-photo">
+      <div class="controls">
+        <button type="button" class="prev" aria-label="Previous screenshot"><svg class="i"><use href="#right"/></svg></button>
+        <div class="caption" aria-live="polite"><span></span> <strong></strong></div>
+        <button type="button" class="next" aria-label="Next screenshot"><svg class="i"><use href="#right"/></svg></button>
+        <a class="save-photo" download aria-label="Download this screenshot"><svg class="i"><use href="#download"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="media" id="trailer" aria-label="Demon Daycare gameplay trailer">
+    <div class="viewer">
+      <button class="dismiss" type="button" aria-label="Close trailer" autofocus><svg class="i"><use href="#close"/></svg></button>
+      <video playsinline controls preload="none" poster="./assets/demon-daycare-key-art.png" aria-label="Demon Daycare gameplay trailer"></video>
+      <div class="video-meta">
+        <span>Demon Daycare <em>Gameplay trailer</em></span>
+        <a class="save-video" href="./assets/demon-daycare-trailer.mp4" download aria-label="Download trailer"><svg class="i"><use href="#download"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

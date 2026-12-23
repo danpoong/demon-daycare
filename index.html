@@ -1,262 +1,238 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Demon Daycare | A co-op daycare sim by Oroom Studio</title>
-  <meta name="description" content="Run a secret daycare for children who could become Demon Kings. Fight Guardians, protect their eggs and raise the children inside. Play solo or in online co-op.">
-  <meta name="theme-color" content="#151423">
-  <link rel="canonical" href="https://danpoong.net/demon-daycare/">
-  <link rel="icon" type="image/png" href="./assets/ui/storybook.png">
-  <link rel="preload" as="image" href="./assets/demon-daycare-key-art.png">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Demon Daycare">
-  <meta property="og:description" content="What if you could save the world by raising its next Demon King? Play solo or with up to three friends.">
-  <meta property="og:url" content="https://danpoong.net/demon-daycare/">
-  <meta property="og:image" content="https://danpoong.net/demon-daycare/assets/demon-daycare-key-art.png">
-  <meta property="og:image:width" content="1672">
-  <meta property="og:image:height" content="941">
-  <meta property="og:image:alt" content="An adventurer reads to two children by lantern light.">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./style.css?v=children">
-  <script src="./site.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demon Daycare | State-licensed daycare for reformed Demon Kings</title>
+<meta name="description" content="A co-op daycare sim for one to four players. Feed tiny Demon Kings, fight giant Guardians for their eggs, and get everyone to bed on time.">
+<meta name="theme-color" content="#f4e8cd">
+<link rel="canonical" href="https://danpoong.net/demon-daycare/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Demon Daycare">
+<meta property="og:description" content="State-licensed daycare for reformed Demon Kings. A co-op daycare sim for one to four players, coming to PC.">
+<meta property="og:url" content="https://danpoong.net/demon-daycare/">
+<meta property="og:image" content="https://danpoong.net/demon-daycare/assets/demon-daycare-key-art.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Gaegu:wght@400;700&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="style.css?v=20261223">
+<link rel="preload" as="image" href="assets/class-day.webp">
 </head>
 <body>
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8v16.4L20 12z" fill="currentColor" stroke-linejoin="round" stroke-width="2"/></symbol>
-    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
-    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
-    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
-    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
-    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
-    <symbol id="hamburger" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
-  </svg>
-  <a class="skip" href="#gameplay">Skip to gameplay</a>
-  <header class="hero" id="home">
-    <div class="scene" aria-hidden="true"></div>
-    <div class="embers" aria-hidden="true"></div>
-    <div class="mast wrap">
-      <a class="studio" href="#home"><img src="./assets/ui/root.png" alt="" width="46" height="46"><span>Oroom Studio</span></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-        <svg class="i"><use href="#hamburger"/></svg>
-      </button>
-      <nav aria-label="Main navigation" id="menu">
-        <a href="#gameplay">Gameplay</a>
-        <a href="#children">Meet the children</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#press">Press kit</a>
-        <a class="mail" href="mailto:yjjh0514@gmail.com"><svg class="i"><use href="#mail"/></svg>Contact</a>
-      </nav>
+<a class="skip" href="#main">Skip to the daycare</a>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<filter id="cr" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".55 .5" numOctaves="2" seed="4" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4.6 3.25" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+<filter id="ink" x="-2%" y="-10%" width="104%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.5"/></filter>
+<filter id="chalk" x="-2%" y="-10%" width="104%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.4 2.75" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+</defs></svg>
+
+<header class="letterhead">
+  <p class="office">Containment Facility No. 7</p>
+  <nav aria-label="Main">
+    <a href="#trailer">Trailer</a><a href="#day">A normal day</a><a href="#children">The children</a><a href="#trips">Field trips</a><a href="#press">Press</a><a class="nav-build" href="#build">Play the build</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="hero-copy">
+    <h1><img src="assets/logo-ink.webp" width="1100" height="484" alt="Demon Daycare"></h1>
+    <p class="tag">State-Licensed Daycare for <span class="reformed">Reformed<svg class="dood u" viewBox="-14 -14 728 88" aria-hidden="true" ><g filter="url(#cr)"><path d="M10 30 C150 14 300 40 450 24 S660 30 690 22 C560 44 380 46 200 50" stroke="#d8432b" stroke-width="11"/></g></svg></span> Demon Kings</p>
+    <p class="pitch">A co-op daycare sim for one to four players. Feed tiny Demon Kings, fight giant Guardians for their eggs, and get everyone to bed on time.</p>
+    <p class="cta"><a class="btn" href="#trailer">Watch the trailer</a><a class="btn line" href="#build">Play the Windows build</a></p>
+    <p class="small">PC on Steam. Early Access target: September 2027.</p>
+  </div>
+  <div class="photo" id="photo" style="--x:68%">
+    <img class="noon" src="assets/class-day.webp" width="2240" height="1260" alt="Class photo: four armoured adventurers and five smiling babies in front of a timber-framed daycare" fetchpriority="high">
+    <div class="over day-over"><svg class="dood sunny" viewBox="-14 -14 288 288" aria-hidden="true" ><g filter="url(#cr)"><path d="M130 78 C176 76 190 118 180 146 C168 184 104 190 84 152 C66 116 90 80 132 78 C150 82 176 108 164 142 C150 166 112 164 102 142 C98 118 116 102 136 106 C146 116 146 134 132 138" stroke="#f2b31c" stroke-width="13"/><path d="M132 52 L136 14" stroke="#ef8a24" stroke-width="11"/><path d="M182 74 L212 42" stroke="#ef8a24" stroke-width="11"/><path d="M206 128 L248 126" stroke="#ef8a24" stroke-width="11"/><path d="M190 180 L220 210" stroke="#ef8a24" stroke-width="11"/><path d="M134 206 L132 248" stroke="#ef8a24" stroke-width="11"/><path d="M80 184 L48 214" stroke="#ef8a24" stroke-width="11"/><path d="M58 134 L14 138" stroke="#ef8a24" stroke-width="11"/><path d="M74 82 L44 48" stroke="#ef8a24" stroke-width="11"/></g></svg></div>
+    <div class="dusk"><img src="assets/class-dusk.webp" width="2240" height="1260" alt="The same class photo at dusk. All five babies are now purple, horned Demon Kings"><svg class="dood moony" viewBox="-14 -14 228 248" aria-hidden="true" ><g filter="url(#cr)"><path d="M126 24 C64 30 34 86 48 134 C62 184 124 204 168 172 C124 170 92 138 94 96 C96 64 110 40 126 24" stroke="#f2b31c" stroke-width="15"/><path d="M72 80 C62 110 74 144 100 162" stroke="#f2b31c" stroke-width="15"/></g></svg></div>
+    <span class="strip s-day">Naps: taken</span><span class="strip s-dusk">Naps: skipped</span>
+    <div class="handle" aria-hidden="true"><i></i><b>drag me</b></div>
+    <input id="nap" type="range" min="0" max="100" value="68" step="1" aria-label="Compare the class with and without nap time">
+  </div>
+</section>
+
+<section class="premise">
+  <div class="order-wrap">
+    <div class="order">
+      <p class="order-top"><span>Royal Office of Containment</span><span>Form 7-B</span></p>
+      <h2>Transfer Order</h2>
+      <dl>
+        <div><dt>Classification</dt><dd>Dangerous Entity</dd></div>
+        <div><dt>Threat Level</dt><dd>1</dd></div>
+        <div class="dir"><dt>Directive</dt><dd>Contain or <span class="elim"><s>eliminate</s><svg class="dood x draw" viewBox="-14 -14 928 148" aria-hidden="true" ><g filter="url(#cr)"><path d="M14 70 C120 48 230 84 340 58 S560 74 690 50 880 66 886 62 C700 78 500 82 330 86 S90 88 40 92 C220 100 480 92 700 88 S840 84 870 82" stroke="#d8432b" stroke-width="15"/></g></svg></span><span class="hugbox"><span class="sr">hug</span><svg class="dood hug" viewBox="0 0 292 200" aria-hidden="true"><g filter="url(#cr)"><path d="M20 6 L26 128" stroke="#2f74c9" stroke-width="19"/><path d="M26 78 C40 48 74 50 76 84 L78 128" stroke="#2f74c9" stroke-width="19"/><path d="M112 58 C104 96 110 128 138 126 C164 122 168 88 166 58" stroke="#2f74c9" stroke-width="19"/><path d="M166 58 C164 92 168 116 180 128" stroke="#2f74c9" stroke-width="19"/><path d="M264 66 C236 44 204 66 208 96 C212 130 252 130 264 98" stroke="#2f74c9" stroke-width="19"/><path d="M266 60 C268 110 274 168 250 182 C232 190 214 182 206 170" stroke="#2f74c9" stroke-width="19"/></g></svg></span></dd></div>
+        <div><dt>Destination</dt><dd>Frontier Containment Facility</dd></div>
+        <div><dt>Subject</dt><dd>DD-001</dd></div>
+      </dl>
+      <span class="stamp" aria-hidden="true">Urgent<br>Subject<br>is live</span>
     </div>
-    <div class="hero-body wrap">
-      <div class="intro">
-        <h1 class="wordmark"><img src="./assets/demon-daycare-logo.png" width="1400" height="680" alt="Demon Daycare" fetchpriority="high"></h1>
-        <p class="hook">What if you could save the world<br><em>by raising its next Demon King?</em></p>
-        <p class="premise">Run a secret daycare for children who could grow up to become Demon Kings. Guide them from their first steps to graduation.</p>
-        <div class="actions">
-          <a href="#gameplay" class="button filled" id="watch"><svg class="i"><use href="#book"/></svg><span>Explore gameplay</span></a>
-          <a href="./press/demon-daycare-press-kit.zip" download class="button secondary"><svg class="i"><use href="#download"/></svg>Download press kit</a>
-        </div>
-        <p class="hero-facts"><span>PC on Steam</span><span>1–4 players</span><span>Online co-op</span></p>
-      </div>
+  </div>
+  <div class="premise-copy">
+    <h2>Your first prisoner would like to be picked up.</h2>
+    <p>Defeated Demon Kings come back as babies. They get shipped to Containment Facility No. 7, out on the frontier, and you were hired to guard the door.</p>
+    <p>The order says contain or eliminate. The dangerous entity is knee-high and hasn’t eaten since the wagon ride. So you give it a name, find a blanket and quietly open a daycare.</p>
+    <div class="talk" aria-label="Dialogue from the opening of the game">
+      <p><b>You</b><span>What’s the baby’s name?</span></p>
+      <p><b>Driver</b><span>Huh? You mean that <em>thing’s</em> name?</span></p>
+      <p><b>Driver</b><span>Why would it have one? If it’s not on the form, it hasn’t got one.</span></p>
     </div>
-    <a class="down" href="#gameplay" aria-label="Discover the game"><svg class="i"><use href="#right"/></svg></a>
-  </header>
-  <main>
-    <section id="gameplay" class="gameplay section">
-      <div class="wrap">
-        <div class="eyebrow">Gameplay</div>
-        <h2>Raise them well. <em>Change their fate.</em></h2>
-        <p class="story">You were told to lock the children away. You opened a daycare instead. Neglect a child for too long and you might have to fight the very same child you tucked into bed last night.</p>
-        <div class="features">
-          <div class="feature-image">
-            <img src="./assets/screenshots/daycare.jpg" id="chapter-image" width="1920" height="1140" loading="lazy" alt="A caregiver in armor holds a baby while three toddlers play in the yard.">
-            <a class="image-link" href="./assets/screenshots/daycare.jpg" aria-label="View full screenshot" data-pic="daycare"><svg class="i"><use href="#expand"/></svg></a>
-          </div>
-          <div class="chapters">
-            <details name="chapter" data-frame="daycare" open>
-              <summary><img src="./assets/ui/c11.png" width="40" height="40" alt="">Raise little Demon Kings</summary>
-              <p>Defeated Demon Kings come back as babies. Give each one a name, hold them through a nightmare and listen for their first word.</p>
-            </details>
-            <details name="chapter" data-frame="transformation">
-              <summary><img src="./assets/ui/c4.png" width="40" height="40" alt="">When the horns appear</summary>
-              <p>A neglected child can turn into a Demon King right in the nursery. If you defeat them, they come back as a baby and you get another chance.</p>
-            </details>
-            <details name="chapter" data-frame="skills">
-              <summary><img src="./assets/ui/h1a.png" width="40" height="40" alt="">Run the daycare</summary>
-              <p>Grow food, cook favorite meals and build new beds. Learn skills that help you reach a crying child a little faster.</p>
-            </details>
-            <details name="chapter" data-frame="guardian">
-              <summary><img src="./assets/ui/e3.png" width="40" height="40" alt="">Venture beyond the nursery</summary>
-              <p>Explore five regions with a sword, spear or bow. Take on the Guardians to bring home the eggs they protect. <a href="#children">Meet the children inside</a></p>
-            </details>
-            <details name="chapter" data-frame="cuddle">
-              <summary><img src="./assets/ui/c9.png" width="40" height="40" alt="">Shape their future</summary>
-              <p>Teach teenagers new skills and hire graduates as staff. A child who forms a strong bond can write a letter to their closest caregiver.</p>
-            </details>
-            <details name="chapter" data-frame="defense">
-              <summary><img src="./assets/ui/h2a.png" width="40" height="40" alt="">Share the shift</summary>
-              <p>Play solo or team up with three friends online. Take turns cooking, keeping watch and reading bedtime stories. When monsters arrive, defend the yard together.</p>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="children section" id="children" aria-labelledby="children-title">
-      <div class="wrap">
-        <div class="eyebrow">Meet the children</div>
-        <h2 id="children-title">Every boss battle begins<br><em>a new childhood.</em></h2>
-        <p class="story">Defeat a regional Guardian and bring home the egg it protected. Defend it against waves of monsters until it hatches. The baby inside once terrorized the entire region.</p>
-        <ul class="portraits">
-          <li>
-            <div class="cameo">
-              <img src="./assets/children/moa.jpg" width="648" height="648" loading="lazy" alt="Moa smiling with both arms outstretched.">
-              <img class="egg" src="./assets/children/meadow-egg.png" width="128" height="128" loading="lazy" alt="Meadow Egg">
-            </div>
-            <h3>Moa</h3>
-            <p>Egg guarded by the<br>Meadow Guardian</p>
-          </li>
-          <li>
-            <div class="cameo">
-              <img src="./assets/children/nadi.jpg" width="648" height="648" loading="lazy" alt="Nadi with dark curls and a curious expression.">
-              <img class="egg" src="./assets/children/wasteland-egg.png" width="128" height="128" loading="lazy" alt="Wildlands Egg">
-            </div>
-            <h3>Nadi</h3>
-            <p>Egg guarded by the<br>Wasteland Guardian</p>
-          </li>
-          <li>
-            <div class="cameo">
-              <img src="./assets/children/sol.jpg" width="648" height="648" loading="lazy" alt="Sol beaming in a red shirt.">
-              <img class="egg" src="./assets/children/ember-egg.png" width="128" height="128" loading="lazy" alt="Flame Egg">
-            </div>
-            <h3>Sol</h3>
-            <p>Egg guarded by the<br>Flame Guardian</p>
-          </li>
-          <li>
-            <div class="cameo">
-              <img src="./assets/children/niv.jpg" width="648" height="648" loading="lazy" alt="Niv sitting quietly with eyes closed.">
-              <img class="egg" src="./assets/children/frost-egg.png" width="128" height="128" loading="lazy" alt="Snowpeak Egg">
-            </div>
-            <h3>Niv</h3>
-            <p>Egg guarded by the<br>Snowpeak Guardian</p>
-          </li>
-        </ul>
-        <p class="story">As the eggs hatch, new regions open up to explore. Back at the daycare, each of these four children has two talents for you to nurture.</p>
-      </div>
-    </section>
-    <section class="gallery section" id="screenshots">
-      <div class="wrap">
-        <div class="gallery-title">
-          <div>
-            <div class="eyebrow">In development</div>
-            <h2>Screenshots</h2>
-          </div>
-          <a href="./press/demon-daycare-press-kit.zip" download class="text-link"><svg class="i"><use href="#download"/></svg>Download the press kit</a>
-        </div>
-        <div class="photos">
-          <a href="./assets/screenshots/meadows.jpg" data-pic="meadows" data-caption="The meadows" aria-label="Expand screenshot, The meadows">
-            <img src="./assets/screenshots/meadows.jpg" width="2112" height="1168" loading="lazy" alt="A knight follows a path beneath flowering trees.">
-            <span>The meadows<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/guardian.jpg" data-pic="guardian" data-caption="The Flame Guardian" aria-label="Expand screenshot, The Flame Guardian">
-            <img src="./assets/screenshots/guardian.jpg" width="2032" height="1143" loading="lazy" alt="A Guardian unleashes an eruption beneath an armored adventurer.">
-            <span>The Flame Guardian<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/orders.jpg" data-pic="orders" data-caption="The transfer order" aria-label="Expand screenshot, The transfer order">
-            <img src="./assets/screenshots/orders.jpg" width="1920" height="1080" loading="lazy" alt="A baby stands next to a transfer order marked Dangerous Entity.">
-            <span>The transfer order<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/cuddle.jpg" data-pic="cuddle" data-caption="A moment of comfort" aria-label="Expand screenshot, A moment of comfort">
-            <img src="./assets/screenshots/cuddle.jpg" width="1530" height="1370" loading="lazy" alt="A caregiver holds a baby close.">
-            <span>A moment of comfort<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/first-steps.jpg" data-pic="first-steps" data-caption="First steps" aria-label="Expand screenshot, First steps">
-            <img src="./assets/screenshots/first-steps.jpg" width="1440" height="1310" loading="lazy" alt="A toddler takes an unsteady step outside the daycare.">
-            <span>First steps<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/transformation.jpg" data-pic="transformation" data-caption="A Demon King awakens" aria-label="Expand screenshot, A Demon King awakens">
-            <img src="./assets/screenshots/transformation.jpg" width="1920" height="1080" loading="lazy" alt="The child sprouts horns and glowing violet eyes as magic gathers in one hand.">
-            <span>A Demon King awakens<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/daycare.jpg" data-pic="daycare" data-caption="The daycare yard" aria-label="Expand screenshot, The daycare yard">
-            <img src="./assets/screenshots/daycare.jpg" width="1920" height="1140" loading="lazy" alt="A caregiver in armor holds a baby while three toddlers play in the yard.">
-            <span>The daycare yard<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/naptime.jpg" data-pic="naptime" data-caption="Naptime" aria-label="Expand screenshot, Naptime">
-            <img src="./assets/screenshots/naptime.jpg" width="1500" height="1300" loading="lazy" alt="A baby sleeps in a wooden crib.">
-            <span>Naptime<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/skills.jpg" data-pic="skills" data-caption="Care skills" aria-label="Expand screenshot, Care skills">
-            <img src="./assets/screenshots/skills.jpg" width="1920" height="1080" loading="lazy" alt="The Care skill tree, with Quick Caregiver selected.">
-            <span>Care skills<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-          <a href="./assets/screenshots/defense.jpg" data-pic="defense" data-caption="Hatchery defense" aria-label="Expand screenshot, Hatchery defense">
-            <img src="./assets/screenshots/defense.jpg" width="1920" height="1080" loading="lazy" alt="An adventurer and two turrets defend the hatchery against monsters.">
-            <span>Hatchery defense<svg class="i"><use href="#expand"/></svg></span>
-          </a>
-        </div>
-      </div>
-    </section>
-    <section id="press" class="press section">
-      <div class="wrap facts">
-        <div>
-          <div class="eyebrow">Press kit</div>
-          <h2>Demon Daycare</h2>
-          <p>A co-op management sim for one to four players. Run a secret daycare for children who could become Demon Kings. Battle Guardians, defend their eggs and help each child grow up to choose their own path.</p>
-          <a href="./press/demon-daycare-press-kit.zip" download class="button filled"><svg class="i"><use href="#download"/></svg>Download press kit</a>
-          <p class="included">Logo, key art, 10 screenshots and an English fact sheet</p>
-          <a class="text-link trailer-link" href="./assets/demon-daycare-trailer.mp4?v=coop" download hidden><svg class="i"><use href="#download"/></svg>Download gameplay trailer</a>
-        </div>
-        <dl>
-          <div><dt>Developer</dt><dd>Oroom Studio</dd></div>
-          <div><dt>Platform</dt><dd>PC on Steam</dd></div>
-          <div><dt>Players</dt><dd>Solo or online co-op for 2–4</dd></div>
-          <div><dt>Languages</dt><dd>English and Korean</dd></div>
-          <div><dt>Status</dt><dd>In development</dd></div>
-          <div><dt>Early Access target</dt><dd>September 2027</dd></div>
-          <div><dt>Full release target</dt><dd>January 29, 2028</dd></div>
-          <div><dt>Engine</dt><dd>Made with Unity 6</dd></div>
-        </dl>
-      </div>
-    </section>
-    <section class="about" id="studio">
-      <div class="wrap">
-        <div class="eyebrow">Oroom Studio</div>
-        <h2>Meet the team</h2>
-        <p>We’re a two-person indie studio in Seoul, South Korea. Demon Daycare is our game about the little moments between big adventures.</p>
-        <a class="text-link" href="mailto:yjjh0514@gmail.com"><svg class="i"><use href="#mail"/></svg>yjjh0514@gmail.com</a>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <a class="studio" href="#home"><img src="./assets/ui/root.png" width="42" height="42" alt=""><span>Oroom Studio</span></a>
-      <small>© Oroom Studio</small>
-      <a class="to-top" href="#home">Back to top <svg class="i"><use href="#right"/></svg></a>
+  </div>
+</section>
+
+<section class="trailer" id="trailer">
+  <div class="trailer-in">
+    <h2>Two years of childcare in under two minutes</h2>
+    <div class="screen">
+      <span class="tape t1"></span><span class="tape t2"></span>
+      <video id="film" controls playsinline preload="none" poster="assets/coop-poster.jpg" width="1920" height="1080" aria-label="Demon Daycare trailer">
+        <source src="assets/demon-daycare-trailer.mp4?v=coop" type="video/mp4">
+        <a href="assets/demon-daycare-trailer.mp4?v=coop">Download the trailer</a>
+      </video>
+      <button class="play" id="play" type="button"><span>Play trailer</span><svg class="dood ring" viewBox="-14 -14 548 198" aria-hidden="true" ><g filter="url(#cr)"><path d="M264 18 C120 12 18 46 22 90 C28 142 170 156 290 150 C420 144 506 116 500 74 C492 34 372 10 226 22" stroke="#d8432b" stroke-width="11"/></g></svg></button>
     </div>
-  </footer>
-  <dialog class="media" id="lightbox" aria-label="Screenshot viewer">
-    <div class="viewer">
-      <button class="dismiss" type="button" aria-label="Close image" autofocus><svg class="i"><use href="#close"/></svg></button>
-      <img alt="" class="full-photo">
-      <div class="controls">
-        <button type="button" class="prev" aria-label="Previous screenshot"><svg class="i"><use href="#right"/></svg></button>
-        <div class="caption" aria-live="polite"><span></span> <strong></strong></div>
-        <button type="button" class="next" aria-label="Next screenshot"><svg class="i"><use href="#right"/></svg></button>
-        <a class="save-photo" download aria-label="Download this screenshot"><svg class="i"><use href="#download"/></svg></a>
-      </div>
+    <p class="under-film"><span>Captured in-engine from the current development version. Most shots hide the interface.</span> <a href="assets/demon-daycare-trailer.mp4?v=coop">Open the video file</a></p>
+  </div>
+</section>
+
+<svg class="tear board" viewBox="0 0 1600 80" preserveAspectRatio="none" aria-hidden="true"><path class="lip" d="M0 80 L0 27.2 L9 27.1 L19 23.4 L28 35.3 L38 35.7 L47 35.6 L57 28.5 L66 30.5 L76 36.5 L85 36.9 L95 35.5 L104 40.4 L114 40.0 L123 43.1 L133 37.6 L142 35.0 L151 45.9 L161 40.2 L170 46.2 L180 50.7 L189 43.9 L199 42.6 L208 34.0 L218 36.6 L227 32.0 L237 28.8 L246 28.6 L256 36.5 L265 33.9 L275 35.9 L284 35.9 L293 31.8 L303 35.7 L312 28.6 L322 36.3 L331 29.9 L341 26.6 L350 23.2 L360 34.4 L369 38.8 L379 26.4 L388 38.6 L398 37.6 L407 38.4 L417 30.4 L426 29.6 L436 33.9 L445 25.7 L454 21.2 L464 29.8 L473 25.7 L483 36.9 L492 29.0 L502 23.4 L511 28.4 L521 24.5 L530 26.7 L540 20.7 L549 27.9 L559 37.4 L568 32.0 L578 25.3 L587 26.9 L596 32.1 L606 23.7 L615 21.9 L625 25.1 L634 17.2 L644 31.1 L653 38.5 L663 44.9 L672 47.3 L682 39.5 L691 38.0 L701 44.1 L710 37.8 L720 41.5 L729 43.8 L738 44.5 L748 40.0 L757 40.4 L767 51.1 L776 43.5 L786 46.7 L795 53.3 L805 38.1 L814 41.1 L824 45.5 L833 32.5 L843 38.5 L852 42.8 L862 48.9 L871 49.5 L880 48.7 L890 47.6 L899 52.5 L909 45.7 L918 31.9 L928 36.1 L937 41.9 L947 32.7 L956 38.0 L966 31.5 L975 32.8 L985 35.0 L994 38.5 L1004 33.9 L1013 38.5 L1022 34.1 L1032 39.5 L1041 39.3 L1051 37.4 L1060 42.4 L1070 40.7 L1079 38.0 L1089 32.9 L1098 24.0 L1108 27.3 L1117 33.4 L1127 31.5 L1136 32.0 L1146 33.6 L1155 29.5 L1164 31.3 L1174 30.0 L1183 38.1 L1193 39.8 L1202 37.6 L1212 36.8 L1221 33.5 L1231 37.1 L1240 32.3 L1250 37.8 L1259 37.4 L1269 29.4 L1278 35.0 L1288 41.6 L1297 40.3 L1307 38.3 L1316 40.6 L1325 32.7 L1335 28.3 L1344 20.3 L1354 35.6 L1363 40.3 L1373 41.7 L1382 42.5 L1392 44.2 L1401 46.4 L1411 35.8 L1420 38.9 L1430 40.4 L1439 36.8 L1449 33.2 L1458 40.4 L1467 32.9 L1477 32.7 L1486 42.8 L1496 36.2 L1505 39.5 L1515 34.3 L1524 32.0 L1534 36.1 L1543 35.9 L1553 32.8 L1562 31.3 L1572 40.1 L1581 36.7 L1591 28.9 L1600 30.1 L1600 80Z"/><path class="sheet" d="M0 80 L0 32.4 L9 35.7 L19 29.9 L28 41.1 L38 41.8 L47 43.4 L57 36.4 L66 39.2 L76 45.9 L85 42.1 L95 44.2 L104 45.9 L114 47.2 L123 53.5 L133 44.5 L142 42.3 L151 54.7 L161 47.5 L170 52.8 L180 62.2 L189 50.2 L199 52.5 L208 39.0 L218 44.4 L227 38.2 L237 36.4 L246 36.0 L256 42.9 L265 40.7 L275 44.7 L284 44.8 L293 41.6 L303 44.7 L312 34.1 L322 43.3 L331 35.6 L341 37.6 L350 29.8 L360 39.9 L369 48.3 L379 34.5 L388 44.1 L398 44.9 L407 45.3 L417 36.9 L426 37.4 L436 41.2 L445 30.9 L454 27.2 L464 39.5 L473 32.1 L483 48.1 L492 37.7 L502 32.3 L511 35.1 L521 30.6 L530 33.1 L540 29.5 L549 34.6 L559 44.8 L568 41.2 L578 32.4 L587 34.8 L596 41.6 L606 29.1 L615 27.4 L625 32.2 L634 24.1 L644 39.7 L653 44.2 L663 52.2 L672 55.3 L682 49.6 L691 43.8 L701 49.6 L710 44.5 L720 47.0 L729 52.1 L738 51.7 L748 50.9 L757 46.1 L767 57.3 L776 48.7 L786 52.9 L795 59.9 L805 46.6 L814 46.5 L824 52.1 L833 40.9 L843 46.5 L852 49.3 L862 54.2 L871 59.0 L880 55.6 L890 56.1 L899 59.1 L909 52.7 L918 38.6 L928 43.6 L937 50.2 L947 43.6 L956 45.0 L966 38.1 L975 37.9 L985 43.8 L994 44.1 L1004 41.7 L1013 44.4 L1022 43.5 L1032 50.4 L1041 44.4 L1051 44.0 L1060 49.1 L1070 45.9 L1079 43.5 L1089 39.6 L1098 30.9 L1108 35.7 L1117 42.4 L1127 37.7 L1136 40.7 L1146 40.3 L1155 38.1 L1164 40.3 L1174 37.0 L1183 47.6 L1193 47.2 L1202 44.6 L1212 44.5 L1221 42.0 L1231 44.0 L1240 39.4 L1250 46.1 L1259 45.2 L1269 35.5 L1278 44.6 L1288 46.8 L1297 46.0 L1307 47.3 L1316 50.4 L1325 40.8 L1335 37.0 L1344 28.1 L1354 42.0 L1363 48.8 L1373 48.7 L1382 50.3 L1392 50.8 L1401 54.4 L1411 42.0 L1420 45.9 L1430 48.7 L1439 48.1 L1449 39.8 L1458 49.4 L1467 41.4 L1477 39.7 L1486 51.6 L1496 47.3 L1505 47.7 L1515 41.4 L1524 44.6 L1534 42.9 L1543 41.1 L1553 37.9 L1562 36.5 L1572 46.7 L1581 42.5 L1591 35.2 L1600 37.1 L1600 80Z"/></svg>
+<section class="day" id="day">
+  <div class="day-in">
+    <div class="day-head">
+      <h2>A normal day</h2>
+      <p>All times are approximate. The children have not agreed to them.</p>
     </div>
-  </dialog>
-  <dialog class="media" id="trailer" aria-label="Demon Daycare co-op gameplay trailer">
-    <div class="viewer">
-      <button class="dismiss" type="button" aria-label="Close trailer" autofocus><svg class="i"><use href="#close"/></svg></button>
-      <video playsinline controls preload="none" poster="./assets/coop-poster.jpg" aria-label="Demon Daycare co-op gameplay trailer"></video>
-      <div class="video-meta">
-        <span>Demon Daycare <em>Co-op gameplay trailer</em></span>
-        <a class="save-video" href="./assets/demon-daycare-trailer.mp4?v=coop" download aria-label="Download trailer"><svg class="i"><use href="#download"/></svg></a>
-      </div>
+    <ol class="table" id="table">
+      <li data-c="breakfast"><button type="button"><time>7 am</time><span><strong>Breakfast</strong>Plant it, water it, cook it, hope they like it. Foodies will be back in ten minutes.</span></button></li>
+      <li data-c="rounds"><button type="button"><time>9 am</time><span><strong>Rounds</strong>Meals, clean diapers, hugs. Check on the one who has gone quiet.</span></button></li>
+      <li data-c="stories"><button type="button"><time>11 am</time><span><strong>Story time</strong>Read to the little ones. Teach the teens a trade.</span></button></li>
+      <li data-c="nap" class="oops"><button type="button"><time>1 pm</time><span><strong><s>Nap time</s> Incident</strong>Leave a child unhappy for too long and the horns grow back. Now you’re fighting the kid you fed this morning. Win, and you get a baby back, along with a second chance.</span></button></li>
+      <li data-c="field"><button type="button"><time>3 pm</time><span><strong>Errands</strong>Take a sword, a spear or a bow. There’s an egg out there, and something very large is sitting on it.</span></button></li>
+      <li data-c="siege"><button type="button"><time>9 pm</time><span><strong>Lights out</strong>Put the egg on the hatchery and lock the gate. Everything in the dark wants it back.</span></button></li>
+      <li data-c="hatch"><button type="button"><time>Dawn</time><span><strong>New arrival</strong>If the egg makes it through the night, set another place at breakfast.</span></button></li>
+    </ol>
+    <div class="pin"><div class="polaroid" id="pola"><video id="clip" muted loop playsinline preload="none" poster="assets/clips/breakfast.webp" width="1120" height="630" aria-label="Gameplay clip"></video><p id="clipcap">Three pumpkins. One complaint.</p></div><span class="magnet"></span></div>
+  </div>
+</section>
+<svg class="tear paper" viewBox="0 0 1600 80" preserveAspectRatio="none" aria-hidden="true"><path class="lip" d="M0 80 L0 32.6 L9 30.5 L19 22.1 L28 28.7 L38 33.9 L47 25.4 L57 31.2 L66 33.4 L76 28.6 L85 35.0 L95 35.9 L104 33.9 L114 25.2 L123 32.9 L133 28.1 L142 26.2 L151 28.5 L161 26.5 L170 29.6 L180 31.1 L189 24.1 L199 30.9 L208 32.5 L218 38.7 L227 27.5 L237 25.6 L246 17.5 L256 27.0 L265 25.0 L275 27.4 L284 30.2 L293 37.7 L303 27.9 L312 28.6 L322 31.6 L331 35.0 L341 42.8 L350 34.8 L360 26.1 L369 32.3 L379 33.7 L388 35.9 L398 34.6 L407 36.4 L417 31.3 L426 37.8 L436 34.6 L445 33.8 L454 29.3 L464 25.8 L473 21.3 L483 28.2 L492 31.3 L502 36.5 L511 35.1 L521 30.2 L530 36.5 L540 36.8 L549 41.3 L559 36.7 L568 31.6 L578 38.3 L587 26.1 L596 25.2 L606 33.1 L615 26.4 L625 28.8 L634 26.0 L644 28.1 L653 32.5 L663 35.2 L672 39.1 L682 44.5 L691 46.0 L701 33.5 L710 34.0 L720 34.8 L729 39.0 L738 29.3 L748 31.9 L757 28.3 L767 34.2 L776 35.5 L786 29.0 L795 34.3 L805 34.6 L814 37.6 L824 41.2 L833 37.4 L843 36.1 L852 40.2 L862 39.5 L871 31.1 L880 32.0 L890 28.8 L899 33.0 L909 35.3 L918 39.5 L928 39.5 L937 29.7 L947 31.9 L956 26.4 L966 29.0 L975 24.8 L985 25.4 L994 21.9 L1004 27.7 L1013 36.9 L1022 27.4 L1032 27.7 L1041 21.5 L1051 17.8 L1060 34.1 L1070 31.5 L1079 30.6 L1089 30.4 L1098 25.0 L1108 26.9 L1117 32.5 L1127 20.7 L1136 28.0 L1146 30.4 L1155 29.4 L1164 23.7 L1174 26.7 L1183 36.5 L1193 43.5 L1202 47.4 L1212 46.0 L1221 40.1 L1231 41.2 L1240 39.1 L1250 32.5 L1259 30.7 L1269 33.9 L1278 30.6 L1288 30.4 L1297 27.5 L1307 25.7 L1316 27.0 L1325 31.6 L1335 32.9 L1344 39.3 L1354 37.6 L1363 37.5 L1373 30.3 L1382 33.1 L1392 31.1 L1401 27.8 L1411 33.4 L1420 32.2 L1430 30.1 L1439 19.7 L1449 17.5 L1458 32.4 L1467 32.1 L1477 39.1 L1486 33.3 L1496 28.9 L1505 27.9 L1515 26.0 L1524 33.9 L1534 27.2 L1543 20.7 L1553 31.4 L1562 39.3 L1572 30.6 L1581 33.8 L1591 27.7 L1600 33.1 L1600 80Z"/><path class="sheet" d="M0 80 L0 40.4 L9 38.4 L19 30.8 L28 38.1 L38 39.1 L47 34.1 L57 36.7 L66 40.6 L76 39.0 L85 41.8 L95 43.2 L104 42.7 L114 32.5 L123 39.5 L133 39.6 L142 32.5 L151 38.4 L161 31.6 L170 37.3 L180 37.3 L189 31.7 L199 38.3 L208 39.0 L218 45.5 L227 36.4 L237 34.5 L246 27.3 L256 36.0 L265 30.5 L275 34.4 L284 36.0 L293 48.6 L303 34.5 L312 34.0 L322 41.1 L331 43.1 L341 48.2 L350 42.1 L360 33.0 L369 38.8 L379 41.6 L388 43.3 L398 39.7 L407 42.4 L417 40.9 L426 44.2 L436 45.8 L445 42.6 L454 38.1 L464 32.5 L473 27.4 L483 34.6 L492 40.2 L502 43.1 L511 42.5 L521 39.4 L530 43.6 L540 44.7 L549 50.8 L559 42.1 L568 37.2 L578 45.4 L587 33.0 L596 33.8 L606 38.8 L615 33.7 L625 36.8 L634 36.1 L644 33.9 L653 38.0 L663 41.9 L672 44.6 L682 52.8 L691 53.2 L701 44.4 L710 39.8 L720 41.1 L729 44.2 L738 35.5 L748 38.5 L757 36.9 L767 39.6 L776 42.1 L786 37.4 L795 42.3 L805 41.1 L814 42.9 L824 50.7 L833 44.3 L843 44.6 L852 46.8 L862 46.5 L871 37.8 L880 39.5 L890 37.0 L899 43.9 L909 42.3 L918 46.1 L928 44.6 L937 38.4 L947 37.5 L956 34.1 L966 35.0 L975 34.2 L985 36.3 L994 27.0 L1004 34.3 L1013 43.6 L1022 32.5 L1032 33.2 L1041 28.2 L1051 24.7 L1060 42.5 L1070 40.5 L1079 36.9 L1089 39.0 L1098 31.7 L1108 35.5 L1117 41.5 L1127 27.7 L1136 37.5 L1146 37.7 L1155 36.5 L1164 31.3 L1174 35.1 L1183 43.5 L1193 50.6 L1202 55.7 L1212 53.8 L1221 46.3 L1231 50.8 L1240 44.3 L1250 38.3 L1259 39.6 L1269 43.8 L1278 38.7 L1288 39.1 L1297 35.3 L1307 32.1 L1316 35.5 L1325 38.6 L1335 40.8 L1344 45.9 L1354 45.6 L1363 43.7 L1373 37.3 L1382 41.4 L1392 42.4 L1401 34.4 L1411 42.3 L1420 40.7 L1430 37.1 L1439 28.5 L1449 28.6 L1458 40.6 L1467 39.1 L1477 51.8 L1486 40.1 L1496 34.0 L1505 33.0 L1515 31.2 L1524 40.4 L1534 33.0 L1543 27.0 L1553 38.4 L1562 45.3 L1572 36.5 L1581 43.8 L1591 36.1 L1600 45.2 L1600 80Z"/></svg>
+
+<section class="children" id="children">
+  <div class="wrap kids-head">
+    <h2>Roll call</h2>
+    <p>The first one arrives by wagon. After that you go out and get them. Each region’s Guardian is sitting on an egg, and each egg used to be a Demon King.</p>
+  </div>
+  <ul class="kids">
+    <li><figure><img src="assets/children/pip.webp" width="640" height="640" loading="lazy" alt="Pip, a baby with messy copper hair and a white top"><svg class="dood crown" viewBox="-14 -14 288 218" aria-hidden="true" ><g filter="url(#cr)"><path d="M28 160 L20 58 L78 108 L128 28 L178 108 L240 54 L230 160 Z" stroke="#f2b31c" stroke-width="15"/><path d="M34 142 L226 142" stroke="#f2b31c" stroke-width="15"/><path d="M126 112 C134 104 142 114 134 122 C126 126 118 118 126 112" stroke="#d8432b" stroke-width="14"/></g></svg></figure><h3>Pip</h3><p>Subject DD-001. The form left the name blank, so you fill it in. We went with Pip.</p></li>
+    <li><figure><img src="assets/children/moa.webp" width="640" height="640" loading="lazy" alt="Moa, a blond baby in a green top"><svg class="dood flower" viewBox="-14 -14 228 288" aria-hidden="true" ><g filter="url(#cr)"><path d="M100 66 C84 28 52 40 66 70 C30 62 28 100 62 98 C38 124 74 144 92 114 C104 150 142 134 126 104 C162 112 168 74 132 76 C152 46 116 30 100 66" stroke="#d8432b" stroke-width="14"/><path d="M88 86 C96 76 112 82 108 94 C100 104 86 98 88 86" stroke="#f2b31c" stroke-width="15"/><path d="M100 122 C104 170 98 210 102 246" stroke="#4f9a3c" stroke-width="14"/><path d="M102 206 C128 176 150 178 158 186 C146 212 122 216 102 212" stroke="#4f9a3c" stroke-width="14"/></g></svg></figure><h3>Moa</h3><p>From the Meadow Guardian’s egg.</p></li>
+    <li><figure><img src="assets/children/nadi.webp" width="640" height="640" loading="lazy" alt="Nadi, a brown-haired baby in a red top"><svg class="dood horns" viewBox="-14 -14 448 178" aria-hidden="true" ><g filter="url(#cr)"><path d="M96 136 C40 128 14 76 26 18 C52 34 74 70 124 92" stroke="#7a4bb0" stroke-width="17"/><path d="M324 136 C380 128 406 76 394 18 C368 34 346 70 296 92" stroke="#7a4bb0" stroke-width="17"/><path d="M40 46 C44 86 66 116 100 122" stroke="#7a4bb0" stroke-width="17"/><path d="M380 46 C376 86 354 116 320 122" stroke="#7a4bb0" stroke-width="17"/></g></svg></figure><h3>Nadi</h3><p>From the Wasteland Guardian’s egg.</p></li>
+    <li><figure><img src="assets/children/sol.webp" width="640" height="640" loading="lazy" alt="Sol, a black-haired baby in a cream top"><svg class="dood sol" viewBox="-14 -14 288 288" aria-hidden="true" ><g filter="url(#cr)"><path d="M130 78 C176 76 190 118 180 146 C168 184 104 190 84 152 C66 116 90 80 132 78 C150 82 176 108 164 142 C150 166 112 164 102 142 C98 118 116 102 136 106 C146 116 146 134 132 138" stroke="#f2b31c" stroke-width="13"/><path d="M132 52 L136 14" stroke="#ef8a24" stroke-width="11"/><path d="M182 74 L212 42" stroke="#ef8a24" stroke-width="11"/><path d="M206 128 L248 126" stroke="#ef8a24" stroke-width="11"/><path d="M190 180 L220 210" stroke="#ef8a24" stroke-width="11"/><path d="M134 206 L132 248" stroke="#ef8a24" stroke-width="11"/><path d="M80 184 L48 214" stroke="#ef8a24" stroke-width="11"/><path d="M58 134 L14 138" stroke="#ef8a24" stroke-width="11"/><path d="M74 82 L44 48" stroke="#ef8a24" stroke-width="11"/></g></svg></figure><h3>Sol</h3><p>From the Flame Guardian’s egg.</p></li>
+    <li><figure><img src="assets/children/niv.webp" width="640" height="640" loading="lazy" alt="Niv, a blond baby in a blue top"><svg class="dood star" viewBox="-14 -14 248 248" aria-hidden="true" ><g filter="url(#cr)"><path d="M110 18 L134 82 L202 84 L148 126 L168 194 L110 154 L52 194 L72 126 L18 84 L86 82 Z" stroke="#f2b31c" stroke-width="15"/><path d="M96 98 L128 98" stroke="#f2b31c" stroke-width="15"/><path d="M88 118 L136 116" stroke="#f2b31c" stroke-width="15"/><path d="M96 136 L126 132" stroke="#f2b31c" stroke-width="15"/></g></svg></figure><h3>Niv</h3><p>From the Snowpeak Guardian’s egg.</p></li>
+  </ul>
+  <div class="wrap tempers">
+    <h3>Known temperaments</h3>
+    <dl>
+      <div><dt>Easygoing</dt><dd>Needs an ordinary amount of care.</dd></div>
+      <div><dt>Foodie</dt><dd>Gets hungry often but eats well.</dd></div>
+      <div><dt>Timid</dt><dd>Easy by day, needy by night.</dd></div>
+      <div><dt>Clingy</dt><dd>Fussy, but a hug works wonders.</dd></div>
+      <div class="cur"><dt>Curious</dt><dd>Learns fast. Look away and they’re gone.</dd></div>
+      <div><dt>Stubborn</dt><dd>Needs patience, but earns a bigger graduation reward.</dd></div>
+      <div><dt>Cheerful</dt><dd>Less prone to stress.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="trips" id="trips">
+  <div class="wrap trips-head">
+    <h2>Field trips</h2>
+    <p>Five regions. New ones open as your eggs hatch, so pack more snacks than you think you need.</p>
+  </div>
+  <div class="regions">
+    <figure class="r1"><img src="assets/shots/meadows.webp" width="1600" height="900" loading="lazy" alt="An adventurer carries a baby down a path lined with daisies"><figcaption>The Meadows</figcaption></figure>
+    <figure class="r2"><img src="assets/shots/sandy-wastes.webp" width="1600" height="900" loading="lazy" alt="Four adventurers walk through golden grass toward red canyon walls"><figcaption>The Sandy Wastes</figcaption></figure>
+    <figure class="r3"><img src="assets/shots/firelands.webp" width="1600" height="900" loading="lazy" alt="The party runs beside a field of lava"><figcaption>The Firelands</figcaption></figure>
+    <figure class="r4"><img src="assets/shots/frozen-peaks.webp" width="1600" height="900" loading="lazy" alt="The party steps out of the snow under a stone arch"><figcaption>The Frozen Peaks</figcaption></figure>
+    <figure class="r5"><img src="assets/shots/abyss.webp" width="1600" height="900" loading="lazy" alt="Four adventurers come through a glowing arch in a violet cave"><figcaption>The Abyss</figcaption></figure>
+  </div>
+  <div class="wrap guard-head"><h3>Every egg comes with a Guardian</h3></div>
+  <ul class="guards">
+    <li><img src="assets/shots/g1.webp" width="720" height="1080" loading="lazy" alt="The Meadow Guardian, a stone giant glowing green with a huge axe"><h4>Meadow Guardian</h4><p>Very large axe.</p></li>
+    <li><img src="assets/shots/g2.webp" width="720" height="1080" loading="lazy" alt="The Wasteland Guardian, a golden knight with sword and shield"><h4>Wasteland Guardian</h4><p>Sword. Shield. Grudge.</p></li>
+    <li><img src="assets/shots/g3.webp" width="720" height="1080" loading="lazy" alt="The Flame Guardian, a giant of black rock and lava"><h4>Flame Guardian</h4><p>Do not hug.</p></li>
+    <li><img src="assets/shots/g4.webp" width="720" height="1080" loading="lazy" alt="The Snowpeak Guardian, a pale stone giant lit with blue"><h4>Snowpeak Guardian</h4><p>Dress warmly.</p></li>
+  </ul>
+</section>
+
+<section class="staff">
+  <div class="wrap staff-in">
+    <figure class="crew"><img src="assets/shots/facility.webp" width="1600" height="900" loading="lazy" alt="Four adventurers in different armour stride out of the daycare behind one very small baby"></figure>
+    <div class="ad">
+      <h2>Help wanted</h2>
+      <p class="big">One to four responsible adults</p>
+      <p>Run the place alone, or online with up to three friends. Duties include cooking, farming, bedtime stories, diaper changes and sword fights, often during the same shift.</p>
+      <p>Someone has to stir the soup while someone else deals with the wolves. Sort it out among yourselves.</p>
+      <p class="pen">no experience needed!!</p>
     </div>
-  </dialog>
+  </div>
+  <div class="wrap grads">
+    <div>
+      <h3>We also hire from within</h3>
+      <p>Babies become teens. Teach a teen well and they graduate, and then you can offer them a job. Former Demon Kings feed the new kids, read to the bored ones and wash the diapers.</p>
+      <p>The ones who grew close to you write letters home.</p>
+    </div>
+    <figure><img src="assets/shots/graduate.webp" width="1600" height="900" loading="lazy" alt="A grown-up child runs across the yard with four babies toddling after them"><figcaption>Applicant was raised here.</figcaption></figure>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="wrap build-in">
+    <div class="pass">
+      <h2>Visiting hours</h2>
+      <p>This is our current development build. Come in, wipe your feet, mind the babies.</p>
+      <p><a class="btn big-btn" href="https://github.com/danpoong/demon-daycare/releases/download/fellowship-2026-12/Demon-Daycare-Fellowship-Windows-x64.7z">Download for Windows</a></p>
+      <p class="small">64-bit, 763 MB, .7z archive. English and Korean. <a href="https://github.com/danpoong/demon-daycare/releases/tag/fellowship-2026-12">Release notes</a></p>
+    </div>
+    <ol class="steps">
+      <li>Extract the archive with <a href="https://www.7-zip.org/">7-Zip</a>.</li>
+      <li>Run <b>BabyCare.exe</b>.</li>
+      <li>To play solo you don’t need Steam. Choose <b>IP / LAN</b>, then <b>Host LAN</b>, then <b>New Game</b>. Pick an empty slot, make a character and press <b>Start Game</b>.</li>
+      <li>For online co-op, follow <b>START_HERE.txt</b> in the folder.</li>
+    </ol>
+  </div>
+  <div class="wrap play-shots">
+    <figure><img src="assets/shots/childcare-hud.webp" width="1600" height="900" loading="lazy" alt="Gameplay with interface: a player stands in the yard among babies with name tags and care meters"><figcaption>On shift, with the interface on</figcaption></figure>
+    <figure><img src="assets/shots/guardian-hud.webp" width="1600" height="900" loading="lazy" alt="Gameplay with interface: a Guardian swings its axe into a red danger zone while its health bar shows at the top"><figcaption>Off shift, same interface</figcaption></figure>
+  </div>
+</section>
+
+<section class="press" id="press">
+  <div class="wrap press-in">
+    <div class="studio">
+      <h2>Oroom Studio</h2>
+      <p>We’re two people in Seoul, South Korea. Demon Daycare is our game about looking after someone the rest of the world has already given up on.</p>
+      <p><a class="mail" href="mailto:yjjh0514@gmail.com">yjjh0514@gmail.com</a></p>
+      <p><a class="btn line" href="press/demon-daycare-press-kit.zip">Download the press kit</a></p>
+      <p class="small">Logo, screenshots and an English fact sheet.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Genre</dt><dd>Co-op daycare sim with action combat</dd></div>
+      <div><dt>Platform</dt><dd>PC on Steam</dd></div>
+      <div><dt>Players</dt><dd>Solo, or online co-op for 2 to 4</dd></div>
+      <div><dt>Languages</dt><dd>English and Korean</dd></div>
+      <div><dt>Early Access</dt><dd>Target: September 2027</dd></div>
+      <div><dt>Full release</dt><dd>Target: January 29, 2028</dd></div>
+      <div><dt>Engine</dt><dd>Unity 6</dd></div>
+      <div><dt>Status</dt><dd>In development</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot"><svg class="dood fb" viewBox="-14 -14 328 388" aria-hidden="true" ><g filter="url(#cr)"><path d="M96 92 C100 58 128 42 156 44 C190 44 212 66 214 96" stroke="#8a5a34" stroke-width="15"/><path d="M112 76 L104 54" stroke="#8a5a34" stroke-width="15"/><path d="M142 62 L140 36" stroke="#8a5a34" stroke-width="15"/><path d="M176 64 L186 40" stroke="#8a5a34" stroke-width="15"/><path d="M90 98 C72 150 100 206 154 206 C210 206 236 152 218 98" stroke="#3a2f2a" stroke-width="12"/><path d="M126 132 C130 140 136 134 132 126" stroke="#3a2f2a" stroke-width="13"/><path d="M180 132 C184 140 190 134 186 126" stroke="#3a2f2a" stroke-width="13"/><path d="M136 164 C146 182 168 182 176 164" stroke="#d8432b" stroke-width="12"/><path d="M106 156 C100 162 108 168 114 162" stroke="#ef8a24" stroke-width="10"/><path d="M196 156 C202 162 206 166 210 160" stroke="#ef8a24" stroke-width="10"/><path d="M122 208 C116 250 116 280 120 296 L190 296 C194 270 192 240 186 208" stroke="#2f74c9" stroke-width="14"/><path d="M120 228 L70 214" stroke="#2f74c9" stroke-width="14"/><path d="M190 228 L240 212" stroke="#2f74c9" stroke-width="14"/><path d="M134 298 L130 340" stroke="#2f74c9" stroke-width="14"/><path d="M176 298 L182 340" stroke="#2f74c9" stroke-width="14"/><path d="M126 262 L190 258" stroke="#2f74c9" stroke-width="14"/></g></svg><p>© Oroom Studio<br>Please close the gate behind you.</p><svg class="dood fd" viewBox="-14 -14 358 418" aria-hidden="true" ><g filter="url(#cr)"><path d="M96 130 C86 96 66 76 48 74 C50 106 62 136 86 152" stroke="#7a4bb0" stroke-width="14"/><path d="M232 130 C242 96 262 74 282 72 C280 106 266 136 244 152" stroke="#7a4bb0" stroke-width="14"/><path d="M84 148 C70 214 104 262 166 262 C230 262 260 214 246 148 C226 116 106 114 84 148" stroke="#3a2f2a" stroke-width="13"/><path d="M128 182 L148 196" stroke="#d8432b" stroke-width="14"/><path d="M206 182 L186 196" stroke="#d8432b" stroke-width="14"/><path d="M136 204 C140 210 144 206 142 200" stroke="#d8432b" stroke-width="14"/><path d="M194 204 C198 210 202 206 200 200" stroke="#d8432b" stroke-width="14"/><path d="M138 232 L152 222 L166 236 L180 222 L194 232" stroke="#3a2f2a" stroke-width="11"/><path d="M130 264 C116 300 110 330 108 356" stroke="#7a4bb0" stroke-width="15"/><path d="M204 264 C216 300 222 330 224 356" stroke="#7a4bb0" stroke-width="15"/><path d="M128 300 C160 310 180 308 208 300" stroke="#7a4bb0" stroke-width="15"/><path d="M118 330 C150 342 188 340 216 330" stroke="#7a4bb0" stroke-width="15"/><path d="M122 284 L76 262" stroke="#7a4bb0" stroke-width="15"/><path d="M210 284 L258 262" stroke="#7a4bb0" stroke-width="15"/></g></svg></div>
+</footer>
+<script src="site.js?v=20261223" defer></script>
 </body>
 </html>
